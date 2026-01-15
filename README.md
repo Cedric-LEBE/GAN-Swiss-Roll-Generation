@@ -15,7 +15,7 @@ Ce projet implémente un GAN (Generative Adversarial Network) pour générer des
 
 ```bash
 # Avec venv (pip)
-python3 -m venv venv
+python3 -m venv .venv
 
 # Activation de l'environnement
 # Sur macOS/Linux :
