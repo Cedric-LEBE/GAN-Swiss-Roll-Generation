@@ -11,10 +11,30 @@ Ce projet implémente un GAN (Generative Adversarial Network) pour générer des
 - Python >= 3.8
 - pip ou conda
 
+### Création de l'environnement virtuel
+
+```bash
+# Avec venv (pip)
+python3 -m venv venv
+
+# Activation de l'environnement
+# Sur macOS/Linux :
+source .venv/bin/activate
+# Sur Windows :
+# venv\Scripts\activate
+
+# Ou avec conda
+conda create -n gan_env python=3.8
+conda activate gan_env
+```
+
 ### Installation des dépendances
 
 ```bash
 # Avec pip
+pip install -e .
+
+# Ou installer les dépendances directement
 pip install torch scikit-learn matplotlib numpy
 
 # Ou avec conda
